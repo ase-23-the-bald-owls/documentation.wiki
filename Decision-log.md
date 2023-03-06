@@ -9,3 +9,8 @@ Also wikis are only possible on repos.
 
 [@BacLuc] decided to make the repository Documentation public, that 2 people can be assigned to one issue.  
 [@BacLuc] also decided to use the feature "Discussions" to start the discussion about our Document Object Model for the e-commerce shop.
+
+# 2023-03-06
+
+The team decided for selling Yu-Gi-Oh! cards and the name Swiss Card Exchange
+
